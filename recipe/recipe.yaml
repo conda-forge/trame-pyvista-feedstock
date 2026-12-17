@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: b075b6315b5055b29cb5333d041c5141134ea5932d9bb23743f9614cd4a71532
+  sha256: 36e441cb000e5937d35d5d8dbb6221ac43ae32c97131ceef3f4cfce54d383e83
 
 build:
   number: 0
