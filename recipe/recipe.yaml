@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: trame-pyvista
-  version: "0.3.7"
+  version: "0.3.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 36e441cb000e5937d35d5d8dbb6221ac43ae32c97131ceef3f4cfce54d383e83
+  sha256: 86fea96d530a3680b98d5905f535fc0061070b9d322573da521ae44f149c0c9e
 
 build:
   number: 0
